@@ -1,7 +1,7 @@
 {
   "version": "4.0.7",
   "versionCode": 407,
-  "apkUrl": "https://github.com/davidglm/mitienditta-releases/releases/download/v-4.0.7/app-debug.apk",
+  "apkUrl": "https://github.com/davidglm/mitienditta-releases/releases/download/v4.0.7/app-debug.apk",
   "notes": "Logo en header y pestañas, opción Crédito en Ventas, sin etiquetas de guía.",
   "force": false
 }
