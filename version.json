@@ -1,7 +1,7 @@
 {
-  "version": "4.10.8",
-  "versionCode": 418,
-  "apkUrl": "https://github.com/davidglm/mitienditta-releases/releases/download/V-4.10.8/app-debug.apk",
-  "notes": "Logo en header y pestañas, opción Crédito en Ventas, sin etiquetas de guía.",
+  "version": "4.10.9",
+  "versionCode": 419,
+  "apkUrl": "https://github.com/davidglm/mitienditta-releases/releases/download/V-4.10.9/app-debug.apk",
+  "notes": "Soporte de Ñ/ñ y tildes en el PDF.",
   "force": false
 }
